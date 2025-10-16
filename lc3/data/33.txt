@@ -1,0 +1,15 @@
+<think>
+嗯，用户让我把一段中文文本翻译成英文，而且要保持专业术语准确。首先，我得仔细看看这段话的意思。原文讲的是“爆仓”和“穿仓”的定义，都是在期货交易中的风险管理。
+
+“爆仓”主要是当保证金余额低于交易所或期货公司的“维持保证金”水平时，期货公司为了避免风险扩大，强制平仓部分或全部持仓的行为。这部分需要准确翻译，“保证金余额”是保证金的余额，“维持保证金”是指规定的最低金额，所以应该是“minimum maintenance margin”。
+
+接下来，“穿仓”指的是保证金余额低于维持保证金，甚至强平后仍有负债的情况。这里“强平”可能是指强行平仓，导致亏损超过保证金，出现负值。翻译时要保留这些关键词，并确保术语准确。
+
+然后，我需要检查一下有没有遗漏的信息或者用词不当的地方。“爆仓”和“穿仓”都是常见的术语，但英文里有时候会有不同的表达方式，比如“short selling”和“long selling”，不过这里主要是在期货交易中，所以可能直接翻译即可。另外，“保证金余额”是“open margin”，而“维持保证金”则是“minimum maintenance margin”。
+
+最后，确保整个句子的流畅性和专业性，同时保持原文的意思不变。这样翻译应该能满足用户的需求了。
+</think>
+
+"爆仓" primarily occurs when the opening margin balance in a futures account falls below the exchange or futures company's "minimum maintenance margin," prompting the futures company to sell part or all of its position to mitigate risk.
+
+"Sell" is used for both cases. In the first case, it refers to selling part or all of the position due to the保证金 balance falling below the minimum maintenance margin. In the second case, selling (i.e., shorting) would result in a negative margin account balance.
